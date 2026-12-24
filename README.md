@@ -20,3 +20,5 @@
 8. LBank
 9. Hyperliquid
 10. Aster
+
+Вопросы, пожелания, предложения arbitrage-assist@proton.me
